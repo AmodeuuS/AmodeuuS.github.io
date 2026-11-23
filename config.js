@@ -7,7 +7,7 @@ window.AMODEUUS_CONFIG = {
                    {
                        "name":  "ren_rouu",
                        "title":  "Вечная фанатка Дотторе",
-                       "amount":  21373
+                       "amount":  23718
                    },
                    {
                        "name":  "trueman_n1",
