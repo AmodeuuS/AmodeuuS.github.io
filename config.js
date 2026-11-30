@@ -1392,6 +1392,21 @@ window.AMODEUUS_CONFIG = {
                         "sourceOrder":  1028,
                         "queueOrder":  null,
                         "date":  ""
+                    },
+                    {
+                        "id":  "entry-1796063272322",
+                        "title":  "Храбрая Сердцем (2012г)",
+                        "type":  "movie",
+                        "status":  "watched",
+                        "score":  5,
+                        "ratingText":  "5/10",
+                        "year":  "30.11.2026",
+                        "requester":  "",
+                        "poster":  "assets/covers/entry-1796063272322.jpg",
+                        "opinion":  "Визуально мультик симпатичный, принцесса неплохая, песни клёвые... И на этом плюсы заканчиваются. Сама принцесса ужасно эгоистичная тварь, мать становится жалко. Мораль будто бы отсутствует. Не пониманию почему мульт называется Храбрая Сердцем, где храбрость то?",
+                        "sourceOrder":  1029,
+                        "queueOrder":  null,
+                        "date":  ""
                     }
                 ],
     "siteEmail":  "amodeuus.site@yandex.ru"
