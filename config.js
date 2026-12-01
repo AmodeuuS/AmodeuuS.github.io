@@ -1407,6 +1407,21 @@ window.AMODEUUS_CONFIG = {
                         "sourceOrder":  1029,
                         "queueOrder":  null,
                         "date":  ""
+                    },
+                    {
+                        "id":  "entry-1796150216573",
+                        "title":  "Анастасия (1997)",
+                        "type":  "movie",
+                        "status":  "watched",
+                        "score":  9.5,
+                        "ratingText":  "9.5/10",
+                        "year":  "01.12.2026",
+                        "requester":  "",
+                        "poster":  "assets/covers/entry-1796150216573.jpg",
+                        "opinion":  "Мульт полный ахуй, какие же тут крутые песни и русские вайбы местами. Приятно видеть разные отсылки и в целом ощущается очень легко. Посмотрел на одном дыхании и было ощущение что я его до этого ни разу не смотрел, в воспоминаниях он был другим.",
+                        "sourceOrder":  1030,
+                        "queueOrder":  null,
+                        "date":  ""
                     }
                 ],
     "siteEmail":  "amodeuus.site@yandex.ru"
