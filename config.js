@@ -1422,6 +1422,21 @@ window.AMODEUUS_CONFIG = {
                         "sourceOrder":  1030,
                         "queueOrder":  null,
                         "date":  ""
+                    },
+                    {
+                        "id":  "entry-1798573550551",
+                        "title":  "Вайолет Эвергарден: Вечность и призрак пера",
+                        "type":  "movie",
+                        "status":  "watched",
+                        "score":  6.5,
+                        "ratingText":  "6.5/10",
+                        "year":  "27.12.2026",
+                        "requester":  "",
+                        "poster":  "assets/covers/entry-1798573550551.jpg",
+                        "opinion":  "Фильм нарисован и снят хорошо, прикольная в целом история, но непонятно зачем. Ощущается как ОВА, никак не связанная с основным сюжетом. Не понимаю зачем такое делать, кроме сбора кассы.",
+                        "sourceOrder":  1031,
+                        "queueOrder":  null,
+                        "date":  ""
                     }
                 ],
     "siteEmail":  "amodeuus.site@yandex.ru"
