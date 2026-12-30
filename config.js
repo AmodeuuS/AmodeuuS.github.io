@@ -1452,6 +1452,21 @@ window.AMODEUUS_CONFIG = {
                         "sourceOrder":  1032,
                         "queueOrder":  null,
                         "date":  ""
+                    },
+                    {
+                        "id":  "entry-1798654663048",
+                        "title":  "Хранители снов",
+                        "type":  "movie",
+                        "status":  "watched",
+                        "score":  8.5,
+                        "ratingText":  "8.5/10",
+                        "year":  "30.12.2026",
+                        "requester":  "",
+                        "poster":  "assets/covers/entry-1798654663048.jpg",
+                        "opinion":  "Прикольный мульт, хоть и выглядит бедновато, бюджет явно небольшой. Но сам концепт осовременивания каких-то поверий по типу санты и т.д - всегда нравились. Каеф, под нг разъёб.",
+                        "sourceOrder":  1033,
+                        "queueOrder":  null,
+                        "date":  ""
                     }
                 ],
     "siteEmail":  "amodeuus.site@yandex.ru"
