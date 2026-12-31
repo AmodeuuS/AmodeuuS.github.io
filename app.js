@@ -117,7 +117,18 @@
     if (special) return {kind:'special', text:special};
     return {kind:'empty', text:'—'};
   }
+  function pairMarkup(item) {
+    const n = item.chatScore;
+    if (!Number.isFinite(n) || n < 1 || n > 10 || Math.round(n*10)/10 !== n) return '';
+    const mine = ratingParts(item);
+    const special = mine.kind === 'special';
+    return '<div class="score-pair' + (special ? ' with-text' : '') + '">' +
+      '<div><span>СТРИМЕР</span><strong>' + esc(mine.text) + '</strong>' + (special ? '' : '<small>/10</small>') + '</div>' +
+      '<div><span>ЧАТ</span><strong>' + n.toFixed(1).replace('.', ',') + '</strong><small>/10</small></div></div>';
+  }
   function ratingMarkup(item){
+    const pair = pairMarkup(item);
+    if (pair) return pair;
     const r = ratingParts(item);
     if (r.kind === 'special') return `<div class="score-badge special"><b>${esc(r.text)}</b></div>`;
     return `<div class="score-badge${r.kind==='empty'?' empty':''}"><b>${esc(r.text)}</b><span>/10</span></div>`;
@@ -370,9 +381,9 @@
     $('#detailKicker').textContent = `// ${typeName(item.type)} ARCHIVE ENTRY`;
     $('#detailMeta').innerHTML = `<span>${completionLabel(item)}</span><span>${esc(item.year || 'ГОД —')}</span>`;
     const rating = ratingParts(item);
-    $('#detailRating').innerHTML = rating.kind === 'special'
+    $('#detailRating').innerHTML = pairMarkup(item) || (rating.kind === 'special'
       ? `<span class="detail-rating-label">ОЦЕНКА</span><b class="detail-rating-special">${esc(rating.text)}</b>`
-      : `<span class="detail-rating-label">ОЦЕНКА</span><b>${esc(rating.text)}</b><small>/10</small>`;
+      : `<span class="detail-rating-label">ОЦЕНКА</span><b>${esc(rating.text)}</b><small>/10</small>`);
     $('#detailRequester').innerHTML = `ЗАКАЗЧИК // <b>${esc(displayRequester(item))}</b>`;
     $('#detailOpinion').textContent = item.opinion || 'Мнение пока не записано.';
     detailDialog.showModal();
